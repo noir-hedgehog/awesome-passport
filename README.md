@@ -15,7 +15,7 @@
 - 带有“间接相关”标记的资源服务于更广泛的 FoloToy 生态，并非 AI Passport 专用。
 
 <!-- CATALOG:START -->
-**收录 86 个仓库 · 元数据更新于 2026-12-07**
+**收录 86 个仓库 · 元数据更新于 2026-12-14**
 
 ## 官方核心项目
 
@@ -23,8 +23,8 @@
 
 | 项目 | 简介 | Stars | 许可证 | 最近推送 / 状态 |
 | --- | --- | ---: | --- | --- |
-| [FoloToy/ai-passport](https://github.com/FoloToy/ai-passport) | AI Passport 官方硬件与 ESP-IDF 开发基线。 | 1042 | MIT | 2026-11-26 |
-| [FoloToy/folo-ai-passport-xiaozhi](https://github.com/FoloToy/folo-ai-passport-xiaozhi) | 适配 AI Passport 的小智语音助手固件。 | 35 | MIT | 2026-10-28 |
+| [FoloToy/ai-passport](https://github.com/FoloToy/ai-passport) | AI Passport 官方硬件与 ESP-IDF 开发基线。 | 1074 | MIT | 2026-11-26 |
+| [FoloToy/folo-ai-passport-xiaozhi](https://github.com/FoloToy/folo-ai-passport-xiaozhi) | 适配 AI Passport 的小智语音助手固件。 | 35 | MIT | 2026-12-12 |
 | [FoloToy/folo-ai-passport-skill](https://github.com/FoloToy/folo-ai-passport-skill) | 面向 AI 工具与 MCP 工作流的官方 Skill。 | 3 | 未声明 | 2026-08-12 |
 
 ## 开发工具与研究
@@ -35,7 +35,7 @@
 | --- | --- | ---: | --- | --- |
 | [KoLoRang/ai-passport-simulator](https://github.com/KoLoRang/ai-passport-simulator) | 带 LCD、按键和音频设备模型的 QEMU PC 模拟器。 | — | — | ⚠️ 暂不可用 |
 | [ChenYiGeEr/ai-passport-simulator](https://github.com/ChenYiGeEr/ai-passport-simulator) | 面向 FoloToy/ai-passport 的桌面模拟器。 | — | — | ⚠️ 暂不可用 |
-| [caogenfunan123/passport-flasher](https://github.com/caogenfunan123/passport-flasher) | 通过 Android USB OTG 刷写 AI Passport 的工具。 | 0 | 未声明 | 2026-08-26 |
+| [caogenfunan123/passport-flasher](https://github.com/caogenfunan123/passport-flasher) | 通过 Android USB OTG 刷写 AI Passport 的工具。 | — | — | ⚠️ 暂不可用 |
 | [ZGF0423/esp32-ai-passport-flasher](https://github.com/ZGF0423/esp32-ai-passport-flasher) | 使用 Python 自动化刷写 ESP32 AI Passport 固件。 | 0 | 未声明 | 2026-08-27 |
 | [neverleftWTF/folotoy-ai-passport-re](https://github.com/neverleftWTF/folotoy-ai-passport-re) | AI Passport 逆向研究与分析工具集。 | 0 | MIT | 2026-08-23 |
 | [zlhdxb/ai-pass-port](https://github.com/zlhdxb/ai-pass-port) | 固件提取、NVS 修改与开发工具集。 | 0 | 未声明 | 2026-08-23 |
@@ -49,12 +49,12 @@
 
 | 项目 | 简介 | Stars | 许可证 | 最近推送 / 状态 |
 | --- | --- | ---: | --- | --- |
-| [BOHUYESHAN-APB/boss-phone](https://github.com/BOHUYESHAN-APB/boss-phone) | 通过掌上终端远程指挥 Codex、Claude Code 等本地 Agent。 | 0 | MIT | 2026-12-07 |
+| [BOHUYESHAN-APB/boss-phone](https://github.com/BOHUYESHAN-APB/boss-phone) | 通过掌上终端远程指挥 Codex、Claude Code 等本地 Agent。 | 0 | MIT | 2026-12-14 |
 | [zhangsan2000w-art/ai-passport-codex-buddy](https://github.com/zhangsan2000w-art/ai-passport-codex-buddy) | Codex 状态提醒、双端审批与 BLE 本地桥。 | 3 | MIT | 2026-09-11 |
-| [bingkina/FoloToy-Codex-Buddy](https://github.com/bingkina/FoloToy-Codex-Buddy) | Codex 状态、像素宠物、声音提醒与实体按键审批。 | 3 | MIT | 2026-08-23 |
+| [bingkina/FoloToy-Codex-Buddy](https://github.com/bingkina/FoloToy-Codex-Buddy) | Codex 状态、像素宠物、声音提醒与实体按键审批。 | 4 | MIT | 2026-08-23 |
 | [zhaohuaxiaoy/folo-ai-passport-voice](https://github.com/zhaohuaxiaoy/folo-ai-passport-voice) | 按住说话、桌面输入注入、Agent 工作流与物理审批。 | 14 | MIT | 2026-08-29 |
 | [ihonghong/ai-passport-macos-voice-remote](https://github.com/ihonghong/ai-passport-macos-voice-remote) | macOS BLE HID 语音输入遥控器与状态界面。 | 0 | MIT | 2026-08-31 |
-| [FoloToy/ai-passport-feishu](https://github.com/FoloToy/ai-passport-feishu) | 面向飞书消息与语音识别的 AI Passport 固件。 | 1 | MIT | 2026-10-15 |
+| [FoloToy/ai-passport-feishu](https://github.com/FoloToy/ai-passport-feishu) | 面向飞书消息与语音识别的 AI Passport 固件。 | 1 | MIT | 2026-12-12 |
 | [yigeiwo/meeting-smart-minutes](https://github.com/yigeiwo/meeting-smart-minutes) | 结合飞书、多模型与 AI Passport 的会议纪要系统。 | 1 | MIT | 2026-09-16 |
 | [YeatsLiao/ai-passport-ppt](https://github.com/YeatsLiao/ai-passport-ppt) | 兼容主流演示软件的 BLE 翻页笔。 | 1 | 未声明 | 2026-08-31 |
 | [YeatsLiao/ai-passport-tiktok-remote](https://github.com/YeatsLiao/ai-passport-tiktok-remote) | 模拟触摸手势的短视频 BLE 遥控器。 | 1 | 未声明 | 2026-08-31 |
@@ -63,7 +63,7 @@
 | [KevinGong2013/esp32-ble-mac-lock](https://github.com/KevinGong2013/esp32-ble-mac-lock) | 基于 AI Passport 的一键 Mac 锁定与解锁器。 | 0 | MIT | 2026-08-27 |
 | [Yijun-Linda/beminder](https://github.com/Yijun-Linda/beminder) | NFC、iPhone 计时、BLE 与实体报警的共享单车提醒系统。 | 0 | 未声明 | 2026-08-25 |
 | [travelerhugo-hu/fmo-mate-for-folotoy-ai-passport](https://github.com/travelerhugo-hu/fmo-mate-for-folotoy-ai-passport) | 面向 AI Passport 的 FMO Mate 应用。 | 0 | 未声明 | 2026-08-31 |
-| [FoloToy/ai-passport-stariver](https://github.com/FoloToy/ai-passport-stariver) | Stariver 桌面伴侣固件。 | 0 | MIT | 2026-08-26 |
+| [FoloToy/ai-passport-stariver](https://github.com/FoloToy/ai-passport-stariver) | Stariver 桌面伴侣固件。 | 0 | MIT | 2026-12-12 |
 | [Ritten1/FoloToyAIPassport](https://github.com/Ritten1/FoloToyAIPassport) | 把环境声音转化为可收集、培养的像素精灵。 | 0 | MIT | 2026-08-24 |
 
 ## 效率、信息与学习
@@ -84,8 +84,8 @@
 | [elaemc0209/folotoy-ai-passport](https://github.com/elaemc0209/folotoy-ai-passport) | 课程表、GPA 助手与硬件测试页面。 | 0 | MIT | 2026-08-28 |
 | [arraylee/ai-passport-answer-book](https://github.com/arraylee/ai-passport-answer-book) | 离线答案之书固件。 | 0 | 未声明 | 2026-08-31 |
 | [arraylee/ai-passport-word-bear](https://github.com/arraylee/ai-passport-word-bear) | 离线单词学习与单词熊固件。 | 0 | 未声明 | 2026-08-31 |
-| [joeseesun/vocab-passport](https://github.com/joeseesun/vocab-passport) | 带发音的离线词根闪卡。 | 12 | MIT | 2026-08-22 |
-| [fancylk/lele-ai-passport](https://github.com/fancylk/lele-ai-passport) | 面向亲子自驾的小学生随身 AI 导游。 | 0 | 未声明 | 2026-11-14 |
+| [joeseesun/vocab-passport](https://github.com/joeseesun/vocab-passport) | 带发音的离线词根闪卡。 | 13 | MIT | 2026-08-22 |
+| [fancylk/lele-ai-passport](https://github.com/fancylk/lele-ai-passport) | 面向亲子自驾的小学生随身 AI 导游。 | 1 | 未声明 | 2026-12-11 |
 | [csn6666/tianji-passport](https://github.com/csn6666/tianji-passport) | 端侧排盘与联网解读的掌心命理机。 | 1 | NOASSERTION | 2026-08-29 |
 | [hyt24/ai-passport-xiaoliuren](https://github.com/hyt24/ai-passport-xiaoliuren) | 小六壬离线硬件应用。 | 3 | MIT | 2026-09-25 |
 | [PhoenixZHC/folotoy_morse_trainer_blank](https://github.com/PhoenixZHC/folotoy_morse_trainer_blank) | 离线摩尔斯码输入与训练固件。 | 0 | 未声明 | 2026-11-04 |
