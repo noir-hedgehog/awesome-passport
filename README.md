@@ -15,7 +15,7 @@
 - 带有“间接相关”标记的资源服务于更广泛的 FoloToy 生态，并非 AI Passport 专用。
 
 <!-- CATALOG:START -->
-**收录 86 个仓库 · 元数据更新于 2026-12-14**
+**收录 86 个仓库 · 元数据更新于 2026-12-21**
 
 ## 官方核心项目
 
@@ -23,7 +23,7 @@
 
 | 项目 | 简介 | Stars | 许可证 | 最近推送 / 状态 |
 | --- | --- | ---: | --- | --- |
-| [FoloToy/ai-passport](https://github.com/FoloToy/ai-passport) | AI Passport 官方硬件与 ESP-IDF 开发基线。 | 1074 | MIT | 2026-11-26 |
+| [FoloToy/ai-passport](https://github.com/FoloToy/ai-passport) | AI Passport 官方硬件与 ESP-IDF 开发基线。 | 1104 | MIT | 2026-12-20 |
 | [FoloToy/folo-ai-passport-xiaozhi](https://github.com/FoloToy/folo-ai-passport-xiaozhi) | 适配 AI Passport 的小智语音助手固件。 | 35 | MIT | 2026-12-12 |
 | [FoloToy/folo-ai-passport-skill](https://github.com/FoloToy/folo-ai-passport-skill) | 面向 AI 工具与 MCP 工作流的官方 Skill。 | 3 | 未声明 | 2026-08-12 |
 
@@ -49,7 +49,7 @@
 
 | 项目 | 简介 | Stars | 许可证 | 最近推送 / 状态 |
 | --- | --- | ---: | --- | --- |
-| [BOHUYESHAN-APB/boss-phone](https://github.com/BOHUYESHAN-APB/boss-phone) | 通过掌上终端远程指挥 Codex、Claude Code 等本地 Agent。 | 0 | MIT | 2026-12-14 |
+| [BOHUYESHAN-APB/boss-phone](https://github.com/BOHUYESHAN-APB/boss-phone) | 通过掌上终端远程指挥 Codex、Claude Code 等本地 Agent。 | 0 | MIT | 2026-12-21 |
 | [zhangsan2000w-art/ai-passport-codex-buddy](https://github.com/zhangsan2000w-art/ai-passport-codex-buddy) | Codex 状态提醒、双端审批与 BLE 本地桥。 | 3 | MIT | 2026-09-11 |
 | [bingkina/FoloToy-Codex-Buddy](https://github.com/bingkina/FoloToy-Codex-Buddy) | Codex 状态、像素宠物、声音提醒与实体按键审批。 | 4 | MIT | 2026-08-23 |
 | [zhaohuaxiaoy/folo-ai-passport-voice](https://github.com/zhaohuaxiaoy/folo-ai-passport-voice) | 按住说话、桌面输入注入、Agent 工作流与物理审批。 | 14 | MIT | 2026-08-29 |
@@ -58,7 +58,7 @@
 | [yigeiwo/meeting-smart-minutes](https://github.com/yigeiwo/meeting-smart-minutes) | 结合飞书、多模型与 AI Passport 的会议纪要系统。 | 1 | MIT | 2026-09-16 |
 | [YeatsLiao/ai-passport-ppt](https://github.com/YeatsLiao/ai-passport-ppt) | 兼容主流演示软件的 BLE 翻页笔。 | 1 | 未声明 | 2026-08-31 |
 | [YeatsLiao/ai-passport-tiktok-remote](https://github.com/YeatsLiao/ai-passport-tiktok-remote) | 模拟触摸手势的短视频 BLE 遥控器。 | 1 | 未声明 | 2026-08-31 |
-| [BigQ749/trae-k2-remote](https://github.com/BigQ749/trae-k2-remote) | 闪电说语音输入与 PPT 控制 BLE 遥控器。 | 1 | MIT | 2026-08-22 |
+| [BigQ749/trae-k2-remote](https://github.com/BigQ749/trae-k2-remote) | 闪电说语音输入与 PPT 控制 BLE 遥控器。 | 1 | MIT | 2026-12-21 |
 | [HwzLoveDz/folo-ai-passport-gesture-wand](https://github.com/HwzLoveDz/folo-ai-passport-gesture-wand) | 把 AI Passport 变成可编程手势控制器。 | 3 | 未声明 | 2026-08-28 |
 | [KevinGong2013/esp32-ble-mac-lock](https://github.com/KevinGong2013/esp32-ble-mac-lock) | 基于 AI Passport 的一键 Mac 锁定与解锁器。 | 0 | MIT | 2026-08-27 |
 | [Yijun-Linda/beminder](https://github.com/Yijun-Linda/beminder) | NFC、iPhone 计时、BLE 与实体报警的共享单车提醒系统。 | 0 | 未声明 | 2026-08-25 |
@@ -106,8 +106,8 @@
 | [Regan-Lu/niulai-ai-passport-firmware](https://github.com/Regan-Lu/niulai-ai-passport-firmware) | 《牛来快跑》可刷写固件与使用说明。 | 2 | 未声明 | 2026-08-26 |
 | [PhoenixZHC/folotoy_donkeykong](https://github.com/PhoenixZHC/folotoy_donkeykong) | 原创像素攀爬游戏 Pixel Climber。 | 0 | MIT | 2026-08-29 |
 | [PhoenixZHC/folotoy-badappleplayer](https://github.com/PhoenixZHC/folotoy-badappleplayer) | Bad Apple!! 全屏视频与音频播放器。 | 0 | MIT | 2026-08-23 |
-| [PhoenixZHC/FoloToy-wyy-musicplayer](https://github.com/PhoenixZHC/FoloToy-wyy-musicplayer) | 网易云音乐歌单、播放控制与局域网中转。 | 3 | 未声明 | 2026-11-11 |
-| [PhoenixZHC/FoloToy-EVA-musicplayer](https://github.com/PhoenixZHC/FoloToy-EVA-musicplayer) | 离线 EVA 风格音乐播放器。 | 4 | MIT | 2026-11-10 |
+| [PhoenixZHC/FoloToy-wyy-musicplayer](https://github.com/PhoenixZHC/FoloToy-wyy-musicplayer) | 网易云音乐歌单、播放控制与局域网中转。 | 3 | 未声明 | 2026-12-19 |
+| [PhoenixZHC/FoloToy-EVA-musicplayer](https://github.com/PhoenixZHC/FoloToy-EVA-musicplayer) | 离线 EVA 风格音乐播放器。 | 4 | MIT | 2026-12-17 |
 | [PhoenixZHC/folotoy_gallery](https://github.com/PhoenixZHC/folotoy_gallery) | 手机上传照片、GIF 与音乐的离线电子相册。 | 1 | 未声明 | 2026-08-26 |
 | [PhoenixZHC/folotoy_shuangseqiu](https://github.com/PhoenixZHC/folotoy_shuangseqiu) | 纯离线双色球随机选号娱乐应用。 | 0 | MIT | 2026-08-26 |
 | [linn0x/ai-passprot-aemeath](https://github.com/linn0x/ai-passprot-aemeath) | Aemeath 离线虚拟宠物。 | 0 | MIT | 2026-08-31 |
@@ -145,9 +145,9 @@
 
 | 项目 | 简介 | Stars | 许可证 | 最近推送 / 状态 |
 | --- | --- | ---: | --- | --- |
-| [FoloToy/folotoy-doc](https://github.com/FoloToy/folotoy-doc) | FoloToy 全产品文档。 | 182 | 未声明 | 2026-11-15 |
+| [FoloToy/folotoy-doc](https://github.com/FoloToy/folotoy-doc) | FoloToy 全产品文档。 | 181 | 未声明 | 2026-11-15 |
 | [FoloToy/folotoy-bin](https://github.com/FoloToy/folotoy-bin) | FoloToy 产品固件与 Releases。 | 32 | 未声明 | 2025-08-13 |
-| [FoloToy/folotoy-server-self-hosting](https://github.com/FoloToy/folotoy-server-self-hosting) | FoloToy 社区服务自托管配置。 | 615 | GPL-3.0 | 2026-09-19 |
+| [FoloToy/folotoy-server-self-hosting](https://github.com/FoloToy/folotoy-server-self-hosting) | FoloToy 社区服务自托管配置。 | 613 | GPL-3.0 | 2026-09-19 |
 | [FoloToy/folotoy-toy-role-config-skill](https://github.com/FoloToy/folotoy-toy-role-config-skill) | 安全配置角色、人设、开场白与声音的 Agent Skill。 | 2 | MIT | 2026-08-14 |
 | [FoloToy/folotoy-openclaw-plugin](https://github.com/FoloToy/folotoy-openclaw-plugin) | FoloToy 的 OpenClaw 通道插件。 | 9 | 未声明 | 2026-04-28 |
 | [FoloToy/folotoy-hermes-agent-plugin](https://github.com/FoloToy/folotoy-hermes-agent-plugin) | 为 FoloToy 接入 Hermes Agent 能力。 | 1 | 未声明 | 2026-04-16 |
